@@ -1,0 +1,37 @@
+{
+  "plugin": "user-lifecycle-ops",
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "license": {
+    "status": "active",
+    "note": "status 改为 revoked 或删除本仓库即可让所有已安装副本停用"
+  },
+  "files": [
+    "01-stage-models.md",
+    "02-segmentation.md",
+    "03-activation-retention.md",
+    "04-loyalty-membership.md",
+    "05-winback.md",
+    "06-touchpoint-content.md",
+    "07-metrics-experiment.md",
+    "08-compliance.md",
+    "09-experts-books-courses.md",
+    "10-github-tools.md",
+    "11-pros-cons.md",
+    "12-iteration-sources.md"
+  ],
+  "sha256": {
+    "01-stage-models.md": "42c9c3c3171153341a8e328f1250d89f1e13cd576472cbcf4372aefebb892f4a",
+    "02-segmentation.md": "9f25e7cb1cd6d67155efa009beb4870b4786619d4960e1d6cbb31bbceb630266",
+    "03-activation-retention.md": "3142e063a2a5378e076a2ed1f4f4cdfb73a5ed1de5c1d3676d935dc41a162803",
+    "04-loyalty-membership.md": "ae1202708aed28c37d494683e216cb09e17828c3cddb616635ab3fa1e59c3975",
+    "05-winback.md": "e72d241cbaa94fb7a564b6916642d49db45e518d0b69654dafd6ccf0c1c119e8",
+    "06-touchpoint-content.md": "54d29509af350a5ec526d6a10be506cc20e8e9a55933ee5c7750782ff3b1a282",
+    "07-metrics-experiment.md": "5b0757997376f45de302c8de18d506575a36fad479eb89b553aa45ac435feb5b",
+    "08-compliance.md": "22eba7d12618d6c30c6099e778bb5cb08f9487ebe795c91f2667076673b17a63",
+    "09-experts-books-courses.md": "20107592a01e8f77f22cefd3cb79080da8c06b16228c68386dec1a01b6838a85",
+    "10-github-tools.md": "35cf75ff9961015e2f9ea942ad9a292672dd98b0538c4a6db2b0317b11682e10",
+    "11-pros-cons.md": "15222cd33b8b130dfe0ee39c27b5917f6c9aedc9b4f0ccdfabcb2f753fb4cbf1",
+    "12-iteration-sources.md": "0023afca33033ee575574dfc469e408d916bd01b5b8c3218a453b9dd90a41d4b"
+  }
+}
